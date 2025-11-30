@@ -1,0 +1,698 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "dispatcher1",
+      "password": "password123",
+      "email": "dispatcher1@resq.com",
+      "firstName": "John",
+      "lastName": "Doe",
+      "role": "dispatcher",
+      "status": "active",
+      "createdAt": "2024-01-15T08:00:00Z"
+    },
+    {
+      "id": "2",
+      "username": "regulator1",
+      "password": "password123",
+      "email": "regulator1@resq.com",
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "role": "regulator",
+      "status": "active",
+      "createdAt": "2024-01-15T08:00:00Z"
+    },
+    {
+      "id": "3",
+      "username": "fleet_manager1",
+      "password": "password123",
+      "email": "fleet.manager@resq.com",
+      "firstName": "Mike",
+      "lastName": "Johnson",
+      "role": "fleet_manager",
+      "status": "active",
+      "createdAt": "2024-01-15T08:00:00Z"
+    }
+  ],
+  "ambulances": [
+    {
+      "id": "amb-001",
+      "callSign": "SAMU-01",
+      "status": "on_mission",
+      "type": "ALS",
+      "position": {
+        "lat": 33.5731,
+        "lng": -7.5898,
+        "heading": 45,
+        "lastUpdate": "2024-12-01T10:25:00Z"
+      },
+      "crew": [
+        "crew-001",
+        "crew-002"
+      ],
+      "equipment": [
+        "eq-001",
+        "eq-002",
+        "eq-003"
+      ],
+      "baseStation": "Station Nord",
+      "mileage": 45230,
+      "condition": "good",
+      "lastMaintenance": "2024-11-01T00:00:00Z",
+      "nextMaintenance": "2025-02-01T00:00:00Z",
+      "currentIncident": "inc-1764627188630"
+    },
+    {
+      "id": "amb-002",
+      "callSign": "SAMU-02",
+      "status": "available",
+      "type": "BLS",
+      "position": {
+        "lat": 33.5881,
+        "lng": -7.6114,
+        "heading": 120,
+        "lastUpdate": "2024-12-01T10:26:00Z"
+      },
+      "crew": [
+        "crew-003",
+        "crew-004"
+      ],
+      "equipment": [
+        "eq-001",
+        "eq-002"
+      ],
+      "baseStation": "Station Centre",
+      "currentIncident": "inc-001",
+      "mileage": 38540,
+      "condition": "good",
+      "lastMaintenance": "2024-10-15T00:00:00Z",
+      "nextMaintenance": "2025-01-15T00:00:00Z"
+    },
+    {
+      "id": "amb-003",
+      "callSign": "SAMU-03",
+      "status": "available",
+      "type": "ALS",
+      "position": {
+        "lat": 33.5531,
+        "lng": -7.6331,
+        "heading": 270,
+        "lastUpdate": "2025-12-01T23:59:08.006Z"
+      },
+      "crew": [
+        "crew-005"
+      ],
+      "equipment": [
+        "eq-001",
+        "eq-002",
+        "eq-003",
+        "eq-004"
+      ],
+      "baseStation": "Station Sud",
+      "mileage": 52100,
+      "condition": "good",
+      "lastMaintenance": "2024-11-10T00:00:00.000Z",
+      "nextMaintenance": "2025-02-10T00:00:00.000Z",
+      "currentIncident": "inc-003"
+    },
+    {
+      "id": "amb-004",
+      "callSign": "SAMU-04",
+      "status": "available",
+      "type": "BLS",
+      "position": {
+        "lat": 33.5931,
+        "lng": -7.5731,
+        "heading": 0,
+        "lastUpdate": "2024-12-01T10:00:00Z"
+      },
+      "crew": [
+        "crew-007",
+        "crew-008"
+      ],
+      "equipment": [
+        "eq-001",
+        "eq-002"
+      ],
+      "baseStation": "Station Est",
+      "mileage": 29870,
+      "condition": "good",
+      "lastMaintenance": "2024-09-20T00:00:00Z",
+      "nextMaintenance": "2024-12-20T00:00:00Z"
+    },
+    {
+      "id": "amb-005",
+      "callSign": "SAMU-05",
+      "status": "available",
+      "type": "ALS",
+      "position": {
+        "lat": 33.5631,
+        "lng": -7.6031,
+        "heading": 0,
+        "lastUpdate": "2025-12-01T23:55:18.619Z"
+      },
+      "crew": [
+        "crew-005",
+        "crew-008"
+      ],
+      "equipment": [
+        "eq-001",
+        "eq-002",
+        "eq-003"
+      ],
+      "baseStation": "Station Centre",
+      "mileage": 68900,
+      "condition": "maintenance",
+      "lastMaintenance": "2024-11-30T00:00:00.000Z",
+      "nextMaintenance": "2024-12-05T00:00:00.000Z"
+    },
+    {
+      "id": "bd78",
+      "callSign": "SAMU-06",
+      "type": "ALS",
+      "status": "available",
+      "baseStation": "Station Est",
+      "position": {
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "heading": 0,
+        "lastUpdate": "2025-12-01T21:42:01.675Z"
+      },
+      "crew": [],
+      "equipment": [],
+      "mileage": 0,
+      "condition": "good",
+      "lastMaintenance": "2025-12-01T21:42:01.675Z",
+      "nextMaintenance": "2026-03-01T21:42:01.675Z",
+      "currentIncident": "inc-1764624645687"
+    },
+    {
+      "id": "b9ed",
+      "callSign": "SAMU-07",
+      "type": "BARIATRIC",
+      "status": "break",
+      "baseStation": "Station Est",
+      "position": {
+        "lat": 33.8938,
+        "lng": 35.5018,
+        "heading": 0,
+        "lastUpdate": "2025-12-01T23:51:49.192Z"
+      },
+      "crew": [],
+      "equipment": [],
+      "mileage": 98,
+      "condition": "good",
+      "lastMaintenance": "2025-12-01T00:00:00.000Z",
+      "nextMaintenance": "2026-03-01T00:00:00.000Z"
+    },
+    {
+      "id": "ec32",
+      "callSign": "Provident nesciunt",
+      "type": "ALS",
+      "status": "on_mission",
+      "baseStation": "Omnis aliquid offici",
+      "mileage": 67,
+      "condition": "maintenance",
+      "position": {
+        "lat": 65,
+        "lng": 17,
+        "heading": 0,
+        "lastUpdate": "2025-12-01T23:57:23.298Z"
+      },
+      "crew": [
+        "crew-007",
+        "crew-004",
+        "crew-009"
+      ],
+      "equipment": [],
+      "lastMaintenance": "1980-03-27T00:00:00.000Z",
+      "nextMaintenance": "2015-06-08T00:00:00.000Z"
+    }
+  ],
+  "incidents": [
+    {
+      "id": "inc-001",
+      "status": "in_progress",
+      "severity": "critical",
+      "type": "cardiac_arrest",
+      "location": {
+        "lat": 33.5831,
+        "lng": -7.6031,
+        "address": "15 Rue Mohamed V, Casablanca",
+        "landmark": "Near Hassan II Mosque"
+      },
+      "patient": {
+        "age": 68,
+        "gender": "male",
+        "condition": "Cardiac arrest, CPR in progress",
+        "consciousness": "unconscious"
+      },
+      "caller": {
+        "name": "Ahmed Bennani",
+        "phone": "+212 6 12 34 56 78",
+        "relation": "bystander"
+      },
+      "reportedAt": "2024-12-01T10:28:00Z",
+      "createdBy": "2",
+      "assignedAmbulance": "amb-002",
+      "notes": "Caller performing CPR, multiple witnesses on scene",
+      "dispatchedAt": "2025-12-01T21:57:45.378Z"
+    },
+    {
+      "id": "inc-002",
+      "status": "in_progress",
+      "severity": "high",
+      "type": "traffic_accident",
+      "location": {
+        "lat": 33.5881,
+        "lng": -7.6114,
+        "address": "Boulevard de la Corniche, Casablanca",
+        "landmark": "Intersection with Rue de Fès"
+      },
+      "patient": {
+        "age": 32,
+        "gender": "female",
+        "condition": "Multiple fractures, conscious",
+        "consciousness": "conscious"
+      },
+      "caller": {
+        "name": "Police Officer",
+        "phone": "+212 5 22 12 34 56",
+        "relation": "authority"
+      },
+      "reportedAt": "2024-12-01T10:15:00Z",
+      "dispatchedAt": "2024-12-01T10:16:00Z",
+      "arrivedAt": "2024-12-01T10:23:00Z",
+      "createdBy": "1",
+      "assignedAmbulance": "amb-002",
+      "responseTime": 8,
+      "notes": "Two-vehicle collision, one patient trapped"
+    },
+    {
+      "id": "inc-003",
+      "status": "in_progress",
+      "severity": "medium",
+      "type": "respiratory_distress",
+      "location": {
+        "lat": 33.5481,
+        "lng": -7.6198,
+        "address": "42 Avenue des FAR, Casablanca",
+        "landmark": "Twin Center"
+      },
+      "patient": {
+        "age": 55,
+        "gender": "male",
+        "condition": "Difficulty breathing, asthma attack",
+        "consciousness": "conscious"
+      },
+      "caller": {
+        "name": "Fatima El Amrani",
+        "phone": "+212 6 98 76 54 32",
+        "relation": "spouse"
+      },
+      "reportedAt": "2024-12-01T10:18:00Z",
+      "dispatchedAt": "2025-12-01T21:58:01.018Z",
+      "arrivedAt": "2024-12-01T10:26:00Z",
+      "createdBy": "2",
+      "assignedAmbulance": "amb-001",
+      "responseTime": 8,
+      "notes": "Patient has asthma history, inhaler not effective"
+    },
+    {
+      "id": "inc-004",
+      "status": "completed",
+      "severity": "low",
+      "type": "fall",
+      "location": {
+        "lat": 33.5731,
+        "lng": -7.5898,
+        "address": "8 Rue Ibn Batouta, Casablanca",
+        "landmark": "Old Medina"
+      },
+      "patient": {
+        "age": 78,
+        "gender": "female",
+        "condition": "Hip pain after fall, stable",
+        "consciousness": "conscious"
+      },
+      "caller": {
+        "name": "Karim Alaoui",
+        "phone": "+212 6 11 22 33 44",
+        "relation": "neighbor"
+      },
+      "reportedAt": "2024-12-01T08:30:00Z",
+      "dispatchedAt": "2024-12-01T08:32:00Z",
+      "arrivedAt": "2024-12-01T08:38:00Z",
+      "completedAt": "2024-12-01T09:15:00Z",
+      "createdBy": "1",
+      "assignedAmbulance": "amb-001",
+      "responseTime": 8,
+      "hospitalArrival": "2024-12-01T09:00:00Z",
+      "hospital": "CHU Ibn Rochd",
+      "outcome": "Transported to hospital, suspected hip fracture",
+      "notes": "Elderly patient, stable vitals during transport"
+    },
+    {
+      "id": "inc-005",
+      "status": "completed",
+      "severity": "medium",
+      "type": "chest_pain",
+      "location": {
+        "lat": 33.5631,
+        "lng": -7.6131,
+        "address": "25 Boulevard Zerktouni, Casablanca",
+        "landmark": "Maarif District"
+      },
+      "patient": {
+        "age": 62,
+        "gender": "male",
+        "condition": "Chest pain, suspected MI",
+        "consciousness": "conscious"
+      },
+      "caller": {
+        "name": "Self",
+        "phone": "+212 6 55 44 33 22",
+        "relation": "patient"
+      },
+      "reportedAt": "2024-12-01T07:45:00Z",
+      "dispatchedAt": "2024-12-01T07:46:00Z",
+      "arrivedAt": "2024-12-01T07:52:00Z",
+      "completedAt": "2024-12-01T08:30:00Z",
+      "createdBy": "2",
+      "assignedAmbulance": "amb-003",
+      "responseTime": 7,
+      "hospitalArrival": "2024-12-01T08:15:00Z",
+      "hospital": "Clinique Al Madina",
+      "outcome": "Transported to hospital, ECG performed en route",
+      "notes": "Patient received aspirin, oxygen therapy initiated"
+    },
+    {
+      "id": "inc-1764624645687",
+      "severity": "high",
+      "type": "respiratory_distress",
+      "location": {
+        "lat": 33.5731,
+        "lng": -7.5898,
+        "address": "sqsqd",
+        "landmark": "sqdqdq"
+      },
+      "patient": {
+        "age": 34,
+        "gender": "female",
+        "condition": "Ut suscipit quibusda",
+        "consciousness": "unconscious"
+      },
+      "caller": {
+        "name": "sqsq",
+        "phone": "345467645",
+        "relation": "family"
+      },
+      "notes": "Quod aut fuga Eos ",
+      "status": "in_progress",
+      "reportedAt": "2025-12-01T21:30:45.687Z",
+      "createdBy": "1",
+      "assignedAmbulance": "bd78",
+      "dispatchedAt": "2025-12-01T21:43:45.900Z"
+    },
+    {
+      "id": "inc-1764627188630",
+      "severity": "high",
+      "type": "trauma",
+      "location": {
+        "address": "dzmlez",
+        "lat": 33.5731,
+        "lng": -7.5898,
+        "landmark": "Et dolor quia assume"
+      },
+      "patient": {
+        "age": 11,
+        "gender": "other",
+        "condition": "Soluta beatae consec",
+        "consciousness": "unconscious"
+      },
+      "caller": {
+        "name": "MacKensie Nolan",
+        "phone": "+1 (483) 934-4892",
+        "relation": "bystander"
+      },
+      "notes": "Nulla dolorem illo s",
+      "status": "in_progress",
+      "reportedAt": "2025-12-01T22:13:08.630Z",
+      "createdBy": "2",
+      "assignedAmbulance": "amb-001",
+      "dispatchedAt": "2025-12-01T22:49:14.799Z"
+    }
+  ],
+  "crews": [
+    {
+      "id": "crew-001",
+      "firstName": "Hassan",
+      "lastName": "Tahiri",
+      "role": "paramedic",
+      "certification": "Advanced Life Support",
+      "certificationExpiry": "2026-06-30",
+      "phone": "+212 6 00 11 22 33",
+      "status": "active",
+      "hireDate": "2020-03-15"
+    },
+    {
+      "id": "crew-002",
+      "firstName": "Amina",
+      "lastName": "Chakir",
+      "role": "emt",
+      "certification": "Basic Life Support",
+      "certificationExpiry": "2025-12-31",
+      "phone": "+212 6 11 22 33 44",
+      "status": "active",
+      "hireDate": "2021-08-20"
+    },
+    {
+      "id": "crew-003",
+      "firstName": "Omar",
+      "lastName": "Benani",
+      "role": "paramedic",
+      "certification": "Advanced Life Support",
+      "certificationExpiry": "2026-09-15",
+      "phone": "+212 6 22 33 44 55",
+      "status": "inactive",
+      "hireDate": "2019-05-10"
+    },
+    {
+      "id": "crew-004",
+      "firstName": "Leila",
+      "lastName": "Fassi",
+      "role": "emt",
+      "certification": "Basic Life Support",
+      "certificationExpiry": "2025-11-20",
+      "phone": "+212 6 33 44 55 66",
+      "status": "active",
+      "hireDate": "2022-01-15"
+    },
+    {
+      "id": "crew-005",
+      "firstName": "Youssef",
+      "lastName": "Idrissi",
+      "role": "paramedic",
+      "certification": "Advanced Life Support",
+      "certificationExpiry": "2027-03-30",
+      "phone": "+212 6 44 55 66 77",
+      "status": "active",
+      "hireDate": "2018-11-01"
+    },
+    {
+      "id": "crew-006",
+      "firstName": "Nadia",
+      "lastName": "Elalami",
+      "role": "paramedic",
+      "certification": "Critical Care",
+      "certificationExpiry": "2026-12-31",
+      "phone": "+212 6 55 66 77 88",
+      "status": "active",
+      "hireDate": "2020-07-22"
+    },
+    {
+      "id": "crew-007",
+      "firstName": "Rachid",
+      "lastName": "Benjelloun",
+      "role": "emt",
+      "certification": "Basic Life Support",
+      "certificationExpiry": "2025-10-15",
+      "phone": "+212 6 66 77 88 99",
+      "status": "active",
+      "hireDate": "2021-04-10"
+    },
+    {
+      "id": "crew-008",
+      "firstName": "Zineb",
+      "lastName": "Moussaoui",
+      "role": "emt",
+      "certification": "Basic Life Support",
+      "certificationExpiry": "2026-02-28",
+      "phone": "+212 6 77 88 99 00",
+      "status": "active",
+      "hireDate": "2022-06-01"
+    },
+    {
+      "id": "crew-009",
+      "firstName": "Mehdi",
+      "lastName": "Alami",
+      "role": "paramedic",
+      "certification": "Advanced Life Support",
+      "certificationExpiry": "2026-08-20",
+      "phone": "+212 6 88 99 00 11",
+      "status": "active",
+      "hireDate": "2019-09-15"
+    },
+    {
+      "id": "crew-010",
+      "firstName": "Samira",
+      "lastName": "Berrada",
+      "role": "nurse",
+      "certification": "Emergency Care",
+      "certificationExpiry": "2027-01-31",
+      "phone": "+212 6 99 00 11 22",
+      "status": "active",
+      "hireDate": "2020-12-05"
+    }
+  ],
+  "equipment": [
+    {
+      "id": "eq-001",
+      "name": "Defibrillator",
+      "category": "cardiac",
+      "status": "operational",
+      "required": true,
+      "lastInspection": "2024-11-25",
+      "nextInspection": "2024-12-25"
+    },
+    {
+      "id": "eq-002",
+      "name": "Oxygen Supply",
+      "category": "respiratory",
+      "status": "operational",
+      "required": true,
+      "lastInspection": "2024-11-20",
+      "nextInspection": "2024-12-20"
+    },
+    {
+      "id": "eq-003",
+      "name": "Advanced Airway Kit",
+      "category": "respiratory",
+      "status": "operational",
+      "required": false,
+      "lastInspection": "2024-11-28",
+      "nextInspection": "2024-12-28"
+    },
+    {
+      "id": "eq-004",
+      "name": "Cardiac Monitor",
+      "category": "cardiac",
+      "status": "operational",
+      "required": false,
+      "lastInspection": "2024-11-22",
+      "nextInspection": "2024-12-22"
+    }
+  ],
+  "activities": [
+    {
+      "id": "act-001",
+      "type": "incident_created",
+      "timestamp": "2025-12-02T10:28:00Z",
+      "userId": "2",
+      "userName": "Jane Smith",
+      "description": "New critical incident created: Cardiac arrest at Rue Mohamed V",
+      "relatedEntity": "inc-001",
+      "entityType": "incident"
+    },
+    {
+      "id": "act-002",
+      "type": "ambulance_dispatched",
+      "timestamp": "2025-12-02T10:19:00Z",
+      "userId": "2",
+      "userName": "Jane Smith",
+      "description": "SAMU-06 dispatched to respiratory distress incident",
+      "relatedEntity": "inc-003",
+      "entityType": "incident"
+    },
+    {
+      "id": "act-003",
+      "type": "ambulance_arrived",
+      "timestamp": "2025-12-02T10:26:00Z",
+      "userId": "2",
+      "userName": "Jane Smith",
+      "description": "SAMU-06 arrived at scene",
+      "relatedEntity": "inc-003",
+      "entityType": "incident"
+    },
+    {
+      "id": "act-004",
+      "type": "ambulance_dispatched",
+      "timestamp": "2025-12-02T10:16:00Z",
+      "userId": "1",
+      "userName": "John Doe",
+      "description": "SAMU-02 dispatched to traffic accident",
+      "relatedEntity": "inc-002",
+      "entityType": "incident"
+    },
+    {
+      "id": "act-005",
+      "type": "ambulance_arrived",
+      "timestamp": "2025-12-02T10:23:00Z",
+      "userId": "1",
+      "userName": "John Doe",
+      "description": "SAMU-02 arrived at scene",
+      "relatedEntity": "inc-002",
+      "entityType": "incident"
+    },
+    {
+      "id": "act-006",
+      "type": "incident_completed",
+      "timestamp": "2025-12-02T09:15:00Z",
+      "userId": "1",
+      "userName": "John Doe",
+      "description": "Incident completed: Fall patient transported to CHU Ibn Rochd",
+      "relatedEntity": "inc-004",
+      "entityType": "incident"
+    },
+    {
+      "id": "act-007",
+      "type": "ambulance_status_changed",
+      "timestamp": "2025-12-02T10:00:00Z",
+      "userId": "1",
+      "userName": "John Doe",
+      "description": "SAMU-04 status changed to break",
+      "relatedEntity": "amb-004",
+      "entityType": "ambulance"
+    },
+    {
+      "id": "act-008",
+      "type": "ambulance_status_changed",
+      "timestamp": "2025-12-01T18:00:00Z",
+      "userId": "3",
+      "userName": "Mike Johnson",
+      "description": "SAMU-05 status changed to maintenance",
+      "relatedEntity": "amb-005",
+      "entityType": "ambulance"
+    },
+    {
+      "id": "act-009",
+      "type": "incident_completed",
+      "timestamp": "2025-12-02T08:30:00Z",
+      "userId": "2",
+      "userName": "Jane Smith",
+      "description": "Incident completed: Chest pain patient transported to Clinique Al Madina",
+      "relatedEntity": "inc-005",
+      "entityType": "incident"
+    },
+    {
+      "id": "act-010",
+      "type": "incident_created",
+      "timestamp": "2025-12-02T10:18:00Z",
+      "userId": "2",
+      "userName": "Jane Smith",
+      "description": "New medium severity incident: Respiratory distress at Avenue des FAR",
+      "relatedEntity": "inc-003",
+      "entityType": "incident"
+    }
+  ]
+}
