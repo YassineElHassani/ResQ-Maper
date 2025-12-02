@@ -30,25 +30,29 @@ Advanced ambulance dispatching solution for emergency medical services. Track yo
 ### Installation
 
 1. Clone the repository
-
+```bash
 git clone https://github.com/YassineElHassani/ResQ-Maper.git
 cd ResQ-Maper
+```
 
 2. Install dependencies
-
+```bash
 npm install
+```
 
 3. Start the development server
-
+```bash
 npm run dev
+```
 
 4. In a separate terminal, start the mock API server
-
+```bash
 npm run server
+```
 
-The application will be available at http://localhost:5173
+The application will be available at `http://localhost:5173`
 
-The API server runs at http://localhost:3000
+The API server runs at `http://localhost:3000`
 
 ## User Roles
 
@@ -60,20 +64,24 @@ The system supports three user roles:
 
 ### Default Login Credentials
 
-Dispatcher:
+**Dispatcher:**
+
 - Username: dispatcher1
 - Password: password123
 
-Regulator:
+**Regulator:**
+
 - Username: regulator1
 - Password: password123
 
-Fleet Manager:
+**Fleet Manager:**
+
 - Username: fleet_manager1
 - Password: password123
 
 ## Project Structure
 
+```plaintext
 src/
 ├── api/              # HTTP client configuration
 ├── app/              # Redux store, router, query client
@@ -90,11 +98,16 @@ src/
 ├── layouts/          # Layout components
 ├── lib/              # Utility functions
 └── pages/            # Page components
+```
 
 ## Available Scripts
 
-- npm run dev - Start development server
-- npm run build - Build for production
-- npm run preview - Preview production build
-- npm run server - Start JSON Server (mock API)
-- npm run lint - Run ESLint
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run server` - Start JSON Server (mock API)
+- `npm run lint` - Run ESLint
+
+## License
+
+© 2025 ResQ Dispatch System. All rights reserved.
