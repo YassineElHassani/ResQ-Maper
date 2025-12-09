@@ -9,4 +9,4 @@ const getEnvVar = (key: string, fallback?: string) => {
 	return value
 }
 
-export const API_BASE_URL = getEnvVar("VITE_API_URL", "http://localhost:5000")
+export const API_BASE_URL = getEnvVar("VITE_API_URL", "http://localhost:3000")
